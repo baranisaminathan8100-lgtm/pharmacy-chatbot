@@ -1,0 +1,37 @@
+# Backend framework
+fastapi==0.111.0
+uvicorn==0.35.0
+
+# OCR
+pytesseract==0.3.13
+Pillow==11.3.0
+
+# NLP
+spacy==3.7.4
+# Download language model separately: v
+
+# Database
+mysql-connector-python==8.4.0  # For MySQL
+pymongo==4.7.2                 # For MongoDB
+
+# Image handling
+opencv-python==4.10.0.82
+
+# CORS for frontend-backend connection
+fastapi[all]
+
+# Environment variable support
+python-dotenv==1.0.1
+
+# Optional: Google Vision API client (if using cloud OCR)
+google-cloud-vision==3.8.0
+
+# Optional: Payment integration (API requests)
+requests==2.31.0
+
+torchvision
+numpy
+pandas
+os
+editdistance
+flask

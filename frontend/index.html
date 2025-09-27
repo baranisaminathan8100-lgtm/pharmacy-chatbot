@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🏥 Pharmacy Assistant</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <select class="language-selector" id="languageSelect">
+        <option value="en">🇺🇸 English</option>
+        <option value="ta">🇮🇳 தமிழ்</option>
+        <option value="hi">🇮🇳 हिंदी</option>
+        <option value="te">🇮🇳 తెలుగు</option>
+      </select>
+      <div class="status-indicator"></div>
+      <h1>🏥 Pharmacy Assistant</h1>
+      <p>Your AI-powered medicine companion</p>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="message bot">
+        <div class="bot-avatar">🤖</div>
+        <div class="message-bubble">
+          <p>👋 Hello! I'm your Pharmacy Assistant. I can help you with:</p>
+          <ul style="margin: 10px 0; padding-left: 20px;">
+            <li>💊 Medicine information & availability</li>
+            <li>🏥 Nearby pharmacy locations</li>
+            <li>📋 Prescription analysis (upload image)</li>
+            <li>🔄 Medicine alternatives</li>
+            <li>⚠ Emergency assistance</li>
+          </ul>
+          <p>How can I help you today?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="typing-indicator" id="typingIndicator">
+      <div class="bot-avatar">🤖</div>
+      <div class="typing-dots">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <div class="input-controls">
+        <button class="control-btn" id="voiceBtn" title="Voice Input">🎤 Voice</button>
+        <button class="control-btn" id="cameraBtn" title="Upload Prescription">📷 Upload</button>
+        <button class="control-btn" id="locationBtn" title="Find Nearby">📍 Nearby</button>
+        <button class="control-btn" id="emergencyBtn" title="Emergency">🚨 Emergency</button>
+      </div>
+
+      <div class="input-container">
+        <textarea 
+          
+          id="userInput" 
+          class="text-input" 
+          placeholder="Type your message or ask about medicines..."
+          rows="1"></textarea>
+
+        <button class="send-btn" id="sendBtn">
+          <span>➤</span>
+        </button>
+      </div>
+
+      <input type="file" id="fileInput" class="file-input" accept="image/*"/>
+    </div>
+  </div>
+
+  <!-- WebLLM CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/webllm/dist/webllm.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
